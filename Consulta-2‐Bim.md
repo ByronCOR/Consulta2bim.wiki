@@ -23,6 +23,11 @@ usaríamos _**Instrumento.__init__(self, precio).**_
 
 ## Herencia múltiple
 En Python, a diferencia de lenguajes como Java o C#, se admite la herencia múltiple, lo que significa que una clase puede heredar de varias clases simultáneamente. Por ejemplo, podríamos tener una clase _**Cocodrilo**_ que herede tanto de Terrestre, con métodos como **_caminar()_** y atributos como _**velocidad_caminar**_, como de _**Acuatico**_, con métodos como **_nadar()_** y atributos como **_velocidad_nadar_**. Se enumeran las clases base separándolas por comas:
+![image](https://github.com/user-attachments/assets/fb468432-9daa-4f4d-ae89-19ffaa76b4f6)
+Si alguna de las clases base tiene métodos con el mismo nombre y número de parámetros, la implementación del método en la clase que aparece más a la derecha en la lista de herencia prevalecerá. Por ejemplo, si _**Terrestre**_ tiene un método _**desplazar()**_ y _**Acuatico**_ también tiene un método _**desplazar()**_, el método de _**Terrestre**_ se usará si _**Cocodrilo**_ llama a **_desplazar()_**, ya que _**Terrestre**_ está a la izquierda en la lista. Por lo tanto, el método _**desplazar()**_ de Terrestre se ejecutará y imprimirá “El animal anda”.
+
+
+
 
 
 
