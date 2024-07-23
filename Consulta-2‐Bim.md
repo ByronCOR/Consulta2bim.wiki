@@ -30,6 +30,27 @@ Si alguna de las clases base tiene métodos con el mismo nombre y número de par
 
 ![image](https://github.com/user-attachments/assets/361f529b-7ebc-40ed-872b-a1b501e82562)
 
+## Polimorfismo
+
+El término polimorfismo, que proviene del griego poly morphos (varias formas), describe la capacidad de los objetos de diferentes clases para responder al mismo mensaje o método. En la programación orientada a objetos, esto se logra a través de la herencia: un objeto de una clase derivada puede ser tratado como un objeto de su clase base, permitiendo que se use en lugares que esperan un objeto de la clase base.
+
+En Python, al ser un lenguaje de tipado dinámico, no hay restricciones estrictas sobre los tipos de los argumentos que se pasan a una función. La única condición es que el objeto debe comportarse como se espera (por ejemplo, debe tener el método que se va a invocar). Por lo tanto, el polimorfismo en Python no es tan crucial como en lenguajes de tipado estático como Java o C++.
+
+El término polimorfismo también se usa a veces para referirse a la sobrecarga de métodos, que es la capacidad de un lenguaje para determinar qué método ejecutar cuando hay varios métodos con el mismo nombre pero diferentes parámetros. En Python, no existe sobrecarga de métodos en el sentido tradicional; el último método definido sobrescribirá los anteriores. Sin embargo, se pueden lograr comportamientos similares usando parámetros con valores por defecto, la sintaxis *args y **kwargs, o decoradores.
+Así, podríamos referenciar objetos mediante el tipo superclase, pero que en
+el momento de ejecutar sus métodos, se llamará realmente a los métodos de
+la clase derivada. El concepto de polimorfismo se encuentra muy ligado al
+enlace dinámico. Python por defecto ya usa el enlace dinámico, con lo que
+no requiere ninguna notación especial para usar polimorfismo
+
+## Bibliografia
+González Duque, R. (2011). Python para todos.
+Rodó, D. M. (2023). El lenguaje Python. Accessed: Jul, 7.
+
+
+
+
+
 
 
 
