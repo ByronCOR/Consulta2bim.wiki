@@ -11,6 +11,8 @@ Para modelar instrumentos musicales en una banda, podemos tener clases como Guit
 
 Para heredar en Python, se coloca el nombre de la superclase entre paréntesis después del nombre de la subclase:
 ![image](https://github.com/user-attachments/assets/2a3432b2-438f-4348-a31b-44619c64325b)
+![image](https://github.com/user-attachments/assets/06f29e01-1586-45f4-8d43-ac75e12c0f2a)
+
 
 
 
