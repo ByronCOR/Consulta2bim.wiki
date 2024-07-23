@@ -5,6 +5,13 @@ Existen tres conceptos clave en la programación orientada a objetos: encapsulam
 
 Cuando una subclase hereda de una superclase, adquiere todos sus atributos y métodos. A esto se le llama "extender una clase".
 
+### Ejemplo
+
 Para modelar instrumentos musicales en una banda, podemos tener clases como Guitarra, Batería y Bajo, que comparten atributos y métodos comunes. En lugar de duplicar estos elementos, es más eficiente crear una clase base Instrumento, de la cual heredan las otras clases.
 
 Para heredar en Python, se coloca el nombre de la superclase entre paréntesis después del nombre de la subclase:
+![image](https://github.com/user-attachments/assets/2a3432b2-438f-4348-a31b-44619c64325b)
+
+
+
+
