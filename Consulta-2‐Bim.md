@@ -13,6 +13,14 @@ Para heredar en Python, se coloca el nombre de la superclase entre paréntesis d
 ![image](https://github.com/user-attachments/assets/2a3432b2-438f-4348-a31b-44619c64325b)
 ![image](https://github.com/user-attachments/assets/06f29e01-1586-45f4-8d43-ac75e12c0f2a)
 
+Si necesitamos agregar un nuevo parámetro, como tipo_cuerda en Guitarra, 
+se puede sobreescribir el método init de la clase Instrumento. 
+En algunos casos, podemos querer sobreescribir un método de la superclase 
+pero ejecutar también el método original de la superclase usando la sintaxis 
+SuperClase.metodo(self, args).
+ Por ejemplo, para llamar al método init de Instrumento desde Guitarra, 
+usaríamos Instrumento.__init__(self, precio).
+
 
 
 
