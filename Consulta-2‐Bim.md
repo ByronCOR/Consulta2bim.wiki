@@ -1,0 +1,10 @@
+# [Consulta] Sobre la implementación de los conceptos de Herencia y Polimorfismo lenguaje de programación Pythona2bim wiki!
+## Herencia
+
+Existen tres conceptos clave en la programación orientada a objetos: encapsulamiento, herencia y polimorfismo.
+
+Cuando una subclase hereda de una superclase, adquiere todos sus atributos y métodos. A esto se le llama "extender una clase".
+
+Para modelar instrumentos musicales en una banda, podemos tener clases como Guitarra, Batería y Bajo, que comparten atributos y métodos comunes. En lugar de duplicar estos elementos, es más eficiente crear una clase base Instrumento, de la cual heredan las otras clases.
+
+Para heredar en Python, se coloca el nombre de la superclase entre paréntesis después del nombre de la subclase:
