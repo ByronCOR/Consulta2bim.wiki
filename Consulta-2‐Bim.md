@@ -20,6 +20,12 @@ pero ejecutar también el método original de la superclase usando la sintaxis
 _**SuperClase.metodo(self, args).**_
  Por ejemplo, para llamar al método init de Instrumento desde Guitarra, 
 usaríamos _**Instrumento.__init__(self, precio).**_
+# Herencia múltiple
+En Python, a diferencia de lenguajes como Java o C#, se admite la herencia múltiple, lo que significa que una clase puede heredar de varias clases simultáneamente. Por ejemplo, podríamos tener una clase _**Cocodrilo**_ que herede tanto de Terrestre, con métodos como **_caminar()_** y atributos como _**velocidad_caminar**_, como de _**Acuatico**_, con métodos como **_nadar()_** y atributos como **_velocidad_nadar_**. Se enumeran las clases base separándolas por comas:
+
+
+
+
 
 
 
